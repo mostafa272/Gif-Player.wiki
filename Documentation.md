@@ -26,4 +26,4 @@ Now we consider the plugin options:
 
 ***
 
-**Important update:** I created a new version (V2.0) for this plugin. In this version .jpg alternative images are created automatically in the same path that the main gif images are there and you don't need to create them manually.
+**Important update:** I created a new version (V2.0) for this plugin. In this version .jpg alternative images are created automatically in the same path that the main gif images are there and there is no need to create them manually.
