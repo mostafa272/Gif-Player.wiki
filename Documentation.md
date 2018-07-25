@@ -3,8 +3,10 @@ The Gif Player is a simple Joomla plugin for playing and stopping the GIF images
 **2) Another image file with the same name of the main GIF file**            
                    
 The second image is used for displaying the image before playing after stopping the GIF files and it is necessary to work this plugin. You should place the second image at the same path of the main GIF image. For example if the path to the main GIF file is : images/path/mypic.gif, another image should be in: images/path/mypic.png.(with the same name).       
-The plugin finds the GIF files automatically and replace them with the second image before playing and after stopping the GIF images.            
-                 
+The plugin finds the GIF files automatically and replace them with the second image before playing and after stopping the GIF images.       
+                    
+**Notice:** In the new version of this plugin, the second image is created automatically from GIF image, there is no need to provide it manually.                
+                      
 Now we consider the plugin options:        
            
              
